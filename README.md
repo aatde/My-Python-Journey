@@ -16,6 +16,7 @@ I'm learning Python step by step on my way to building practical AI solutions. E
 - `print(input(...))` shows the answer but doesn't save it. Use `answer = input(...)`.
 - Indentation decides which block a line belongs to.
 - `elif` stops at the first match; separate `if`s don't.
+-  A `while` loop never stops if nothing inside it changes the condition (forgetting `count = count + 1`).
 
 ## Next
-Loops (`while`), lists, then dictionaries and functions.
+Lists, then dictionaries and functions.
