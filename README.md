@@ -1,9 +1,19 @@
 # My Python Journey 🐍
 
-Welcome to my learning space! Here I document my progress as I learn Python and build AI Solutions.
+I'm learning Python step by step on my way to building practical AI solutions. Every exercise lives here, with notes on what I learned and what went wrong.
 
-Each file is one exercise. Browse the files above.
+## Exercises
 
-## money_checker.py
-The program asks about your financial situation and prints a message based on your answers.
-It practices using if, else and nested if statements.
+| File | What it does | Concepts |
+|---|---|---|
+| `Hello_World.py` | Prints a greeting | `print` |
+| `money_checker.py` | Asks about your finances and responds | `input`, `if/else`, nested `if`, `strip().lower()` |
+| `age_checker.py` | Classifies an age as child, teen or adult | `if/elif/else`, `and` |
+
+## Lessons learned
+- `print(input(...))` shows the answer but doesn't save it. Use `answer = input(...)`.
+- Indentation decides which block a line belongs to.
+- `elif` stops at the first match; separate `if`s don't.
+
+## Next
+Loops (`while`), lists, then dictionaries and functions.
