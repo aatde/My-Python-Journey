@@ -9,6 +9,8 @@ I'm learning Python step by step on my way to building practical AI solutions. E
 | `Hello_World.py` | Prints a greeting | `print` |
 | `money_checker.py` | Asks about your finances and responds | `input`, `if/else`, nested `if`, `strip().lower()` |
 | `age_checker.py` | Classifies an age as child, teen or adult | `if/elif/else`, `and` |
+| `exit_loop.py` | Asks for input until you type "exit" | `while`, `input` |
+| `count_to_five.py` | Prints numbers 1 to 5 | `while`, counter, `<=` |
 
 ## Lessons learned
 - `print(input(...))` shows the answer but doesn't save it. Use `answer = input(...)`.
